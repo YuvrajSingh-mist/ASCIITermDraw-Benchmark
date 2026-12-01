@@ -1,0 +1,21 @@
+# ASCIITermDraw-Bench
+
+> Benchmark for evaluating how well LLMs and VLMs generate and edit structured ASCII diagrams in plain text across 80 tasks.
+
+- Canonical URL: https://yuvrajsingh-mist.github.io/ASCIITermDraw-Benchmark/
+- Author: Yuvraj Singh (https://yuvrajsingh.io/)
+- GitHub Repository: https://github.com/YuvrajSingh-mist/ASCIITermDraw-Benchmark
+- Public Dataset (Hugging Face): https://huggingface.co/datasets/YuvrajSingh9886/asciitermdraw-bench-public
+- DOI: https://doi.org/10.5281/zenodo.23198058
+
+## Key Pages
+
+- [Overview & Leaderboard](https://yuvrajsingh-mist.github.io/ASCIITermDraw-Benchmark/): Benchmark summary, leaderboard, performance-per-dollar charts, methodology, and citation.
+- [Public Example Tasks](https://yuvrajsingh-mist.github.io/ASCIITermDraw-Benchmark/pages/tasks.html): Easy, medium, and hard sample tasks across all four categories.
+- [Quick Start Guide](https://yuvrajsingh-mist.github.io/ASCIITermDraw-Benchmark/pages/quickstart.html): Setup, Playwright PNG rendering, inference, and DeepEval judging instructions.
+
+## Benchmark Structure
+
+- 80 tasks across 4 categories (20 per category): Box Layout Basics, Network Topology Diagrams, Diagram Editing (image-conditioned), and Software Architecture Diagrams.
+- Scoring: Each candidate ASCII output is rendered to a diagram-only PNG with Playwright and judged across repeated rounds (`num_judgments`, default 5) using a multimodal DeepEval `BaseMetric` judge (OpenAI or Anthropic) combining a harness-computed structural score (`assertions.json`) and a semantic rubric score (`geval_score = geval_structural_score + geval_semantics_score`).
+- Licensing: Code and tooling under Apache License 2.0; public benchmark task content under CC BY 4.0.

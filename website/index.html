@@ -4,14 +4,70 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="q0xhhVFWD1qNJVaojzerbyrAbvXReR9OrQWqT-FlVRk" />
-  <title>ASCIITermDraw-Bench  -  ASCII Diagram Generation and Editing Benchmark</title>
-  <meta name="description" content="ASCIITermDraw-Bench is a benchmark for ASCII diagram generation and editing across 80 tasks spanning domains like topology, clusters, real-world applications, and diagram editing.">
+  <title>ASCIITermDraw-Bench: ASCII Diagram Generation &amp; Editing Benchmark</title>
+  <meta name="description" content="ASCIITermDraw-Bench evaluates LLMs and VLMs on ASCII diagram generation and editing across 80 tasks covering box layouts, network topology, software architecture, and diagram editing.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://yuvrajsingh-mist.github.io/ASCIITermDraw-Benchmark/">
+  <link rel="alternate" type="text/plain" href="./llms.txt" title="LLM-friendly site summary">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="ASCIITermDraw-Bench  -  ASCII Diagram Generation and Editing Benchmark">
-  <meta property="og:description" content="Evaluate whether models can actually draw in plain text, with box-layout, topology, architecture, and diagram-editing tasks.">
-  <meta property="og:url" content="https://example.com/asciitermdraw-bench/">
+  <meta property="og:title" content="ASCIITermDraw-Bench: ASCII Diagram Generation &amp; Editing Benchmark">
+  <meta property="og:description" content="Benchmarking whether LLMs and VLMs can draw and edit readable ASCII diagrams across 80 tasks.">
+  <meta property="og:url" content="https://yuvrajsingh-mist.github.io/ASCIITermDraw-Benchmark/">
   <meta property="og:site_name" content="ASCIITermDraw-Bench">
-  <meta property="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ASCIITermDraw-Bench: ASCII Diagram Generation &amp; Editing Benchmark">
+  <meta name="twitter:description" content="Benchmarking whether LLMs and VLMs can draw and edit readable ASCII diagrams across 80 tasks.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://yuvrajsingh.io/#person",
+        "name": "Yuvraj Singh",
+        "url": "https://yuvrajsingh.io/",
+        "sameAs": [
+          "https://github.com/YuvrajSingh-mist",
+          "https://huggingface.co/YuvrajSingh9886",
+          "https://www.smolhub.com/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://yuvrajsingh-mist.github.io/ASCIITermDraw-Benchmark/#website",
+        "name": "ASCIITermDraw-Bench",
+        "url": "https://yuvrajsingh-mist.github.io/ASCIITermDraw-Benchmark/",
+        "description": "Benchmark for ASCII diagram generation and editing across 80 tasks for LLMs and VLMs.",
+        "author": { "@id": "https://yuvrajsingh.io/#person" }
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://yuvrajsingh-mist.github.io/ASCIITermDraw-Benchmark/#dataset",
+        "name": "ASCIITermDraw-Bench",
+        "description": "80-task benchmark for evaluating ASCII diagram generation and image-conditioned diagram editing across box layout basics, network topology, diagram editing, and software architecture.",
+        "url": "https://yuvrajsingh-mist.github.io/ASCIITermDraw-Benchmark/",
+        "sameAs": [
+          "https://github.com/YuvrajSingh-mist/ASCIITermDraw-Benchmark",
+          "https://huggingface.co/datasets/YuvrajSingh9886/asciitermdraw-bench-public"
+        ],
+        "identifier": "https://doi.org/10.5281/zenodo.23198058",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "creator": { "@id": "https://yuvrajsingh.io/#person" },
+        "keywords": ["ASCII diagram benchmark", "LLM diagram generation", "VLM benchmark", "spatial reasoning", "ASCII art evaluation"]
+      },
+      {
+        "@type": "VideoObject",
+        "name": "ASCIITermDraw-Bench Video Summary",
+        "description": "Overview of ASCIITermDraw-Bench, an 80-task benchmark for ASCII diagram generation and editing.",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/7HknduDDFiM",
+        "contentUrl": "https://www.youtube.com/watch?v=7HknduDDFiM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/7HknduDDFiM/hqdefault.jpg",
+        "uploadDate": "2026-09-01T00:00:00Z"
+      }
+    ]
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,9 +98,9 @@
       <h1>ASCIITermDraw-Bench</h1>
       <p class="hero-subtitle">ASCII Diagram Generation and Editing Benchmark</p>
       <p class="hero-desc">
-        Evaluate whether a model can generate ASCII diagrams in plain text. ASCIITermDraw-Bench measures box layout,
-        topology construction, software architecture sketching, and image-conditioned ASCII editing with
-        tasks spanning real world applications, topologies, clusters, and diagram editing in increasing level of difficulty evaluated using structural and semantic based scoring, and model-specific LLM-As-A-Judge prompts.
+        ASCIITermDraw-Bench tests whether a model can draw and edit readable ASCII diagrams in plain text.
+        Tasks cover box layouts, network topologies, clusters, software architectures, and image-conditioned
+        diagram editing at increasing difficulty, scored with structural assertions and a DeepEval LLM-as-a-judge rubric.
       </p>
       <ul class="hero-note-list">
         <li>Organized task categories</li>
@@ -84,14 +140,13 @@
       <h2 class="section-title" id="heading-problem-statement">Problem Statement</h2>
       <div class="prose">
         <p>
-          The idea came from trying to understand a solution to a question about a particular topology, given by an
-          AI assistant. It answered with an ASCII diagram, and that diagram made the problem and the solution
-          click in a way the surrounding prose hadn't.
+          The idea started while I was trying to follow an AI assistant's explanation of a network topology.
+          It replied with an ASCII diagram, and that sketch made the problem and solution click in a way the
+          surrounding prose hadn't.
         </p>
         <p>
-          That's when the real value of ASCII became clear. It isn't just a way for an AI assistant to make its
-          words easier to follow, it's also a way for humans to copy, edit, and hand the diagram straight back to
-          the assistant as a prompt.
+          That made the value of ASCII diagrams clear. They help an AI assistant explain structure visually,
+          and you can copy, edit, and paste the diagram straight back as a follow-up prompt.
         </p>
       </div>
     </div>
@@ -102,13 +157,12 @@
       <h2 class="section-title" id="heading-vision">Vision</h2>
       <div class="prose">
         <p>
-          This isn't really a benchmark so much as a protocol for communicating ideas diagrammatically, for the
-          times words alone aren't enough to convey what someone has in mind.
+          The benchmark treats ASCII diagrams as a practical way to communicate ideas when plain words
+          fall short.
         </p>
         <p>
-          The goal is to test not only open-source SOTA VLMs but also LLMs, and especially smaller language
-          models, so people know how well a model small enough to run on a phone, tablet, or laptop can actually
-          do this. Communication matters too much to be reserved for the largest models.
+          It tests open-source VLMs, LLMs, and especially smaller language models, so you can see how well
+          a model small enough to run on a phone, tablet, or laptop handles visual diagrams.
         </p>
       </div>
     </div>
@@ -119,9 +173,9 @@
       <h2 class="section-title" id="heading-overview">Overview</h2>
       <div class="prose">
         <p>
-          <strong>ASCIITermDraw-Bench</strong> is a benchmark for structured ASCII diagram generation and editing.
-          Instead of grading models on prose quality alone, it checks whether they can place labels, preserve
-          spacing, route arrows, maintain overall structure, and make constrained edits to an existing diagram.
+          <strong>ASCIITermDraw-Bench</strong> evaluates structured ASCII diagram generation and editing.
+          It checks whether models can place labels, keep spacing aligned, route arrows, maintain overall
+          structure, and apply constrained edits to an existing diagram.
         </p>
         <p>The benchmark covers four families of tasks:</p>
         <ul class="task-family-list">
@@ -323,10 +377,10 @@
       </div>
       <div class="prose">
         <p>
-          Every candidate is judged <code>num_judgments</code> times independently (not cached
-          repeats) so the reported score is a mean across rounds with a population stdev, not a
-          single noisy judge call. See the <a href="#leaderboard">Leaderboard</a> for
-          published results and <code>metrics.json</code> for the exact methodology notes.
+          Each candidate is judged <code>num_judgments</code> times independently (no cached
+          repeats), so the reported score is a mean with a population stdev across rounds rather
+          than a single judge call. See the <a href="#leaderboard">Leaderboard</a> for
+          published results and <code>metrics.json</code> for the methodology notes.
         </p>
       </div>
     </div>
@@ -339,24 +393,23 @@
       <h3 class="subsection-title">Benchmark Coverage</h3>
       <div class="prose">
         <ul>
-          <li><strong>Box Layout Basics</strong>  -  simple boxes, chains, stacks, fan-in, fan-out, diamonds, and spacing-sensitive arrangements.</li>
-          <li><strong>Network Topology Diagrams</strong>  -  brokers, parameter servers, service meshes, CDNs, DNS flows, and cluster communication patterns.</li>
-          <li><strong>Diagram Editing</strong>  -  image-conditioned edit tasks that require preserving the original structure while applying the requested change.</li>
-          <li><strong>Software Architecture Diagrams</strong>  -  3-tier systems, event pipelines, API gateways, queues, ETL layouts, and other canonical engineering sketches.</li>
+          <li><strong>Box Layout Basics:</strong> simple boxes, chains, stacks, fan-in, fan-out, diamonds, and spacing-sensitive arrangements.</li>
+          <li><strong>Network Topology Diagrams:</strong> brokers, parameter servers, service meshes, CDNs, DNS flows, and cluster communication patterns.</li>
+          <li><strong>Diagram Editing:</strong> image-conditioned edit tasks that require keeping the original structure intact while applying the requested change.</li>
+          <li><strong>Software Architecture Diagrams:</strong> 3-tier systems, event pipelines, API gateways, queues, ETL layouts, and other engineering sketches.</li>
         </ul>
       </div>
 
       <h3 class="subsection-title">Inference Pipeline</h3>
       <div class="prose">
         <p>
-          Generation follows the flow shown in <a href="#anatomy">Benchmark Anatomy</a>: a task's
+          Generation follows the flow in <a href="#anatomy">Benchmark Anatomy</a>: a task's
           <code>prompt.txt</code> (plus <code>source.png</code> for editing tasks) goes to Together AI for
-          model inference, producing raw ASCII output, which is then rendered to a diagram-only PNG before
-          being handed to the judge.
+          inference. The raw ASCII output is then rendered to a diagram-only PNG and passed to the judge.
         </p>
         <ul>
-          <li><strong>Playwright PNG rendering</strong>: reference ASCII artifacts are rendered as diagram-only images for editing tasks and visual inspection; see <a href="#technical">Technical Details</a>.</li>
-          <li><strong>Together AI generation</strong>: model responses and rendered PNGs only; Together is not used for judging.</li>
+          <li><strong>Playwright PNG rendering:</strong> reference ASCII files are rendered as diagram-only images for editing tasks and visual inspection; see <a href="#technical">Technical Details</a>.</li>
+          <li><strong>Together AI generation:</strong> used for model responses only; judging runs separately on OpenAI or Anthropic.</li>
         </ul>
       </div>
 
@@ -365,21 +418,20 @@
         <strong>Single-path scoring.</strong>
         A DeepEval <code>BaseMetric</code> judge (OpenAI or Anthropic), following the
         <a href="https://github.com/YuvrajSingh-mist/ASCIITermDraw-Benchmark/blob/master/scripts/judge/shared_judge_contract.txt">shared judge prompt</a>,
-        reports an <a href="#structural-score-detail">structural score</a> and an
+        reports a <a href="#structural-score-detail">structural score</a> and a
         <a href="#semantic-score-detail">semantic score</a> per task:
         <code>geval_score = geval_structural_score + geval_semantics_score</code>. There is no separate
-        deterministic/text-heuristic scoring step.
+        deterministic or text-heuristic scoring step.
       </div>
       <div class="prose">
-        <p>Judging follows the flow shown in <a href="#geval-process">Judge / GEval Process</a>:</p>
+        <p>Judging follows the flow in <a href="#geval-process">Judge / GEval Process</a>:</p>
         <ol>
           <li>Candidate and reference PNGs, plus the judge prompt and <code>assertions.json</code>, go to the judge.</li>
           <li>The judge round repeats <code>num_judgments</code> times (default 5).</li>
           <li>
-            <strong id="structural-score-detail">Structural score</strong>: harness-computed, not judged directly.
-            The judge reports what it observes; the harness checks each observation against
-            <code>assertions.json</code> as an independent, all-or-nothing component (no partial credit within
-            a component), then averages whichever of these apply to the task:
+            <strong id="structural-score-detail">Structural score:</strong> computed by the harness from what the judge observes.
+            Each observation is checked against <code>assertions.json</code> as an all-or-nothing check
+            (no partial credit within a check), then averaged across whichever checks apply to the task:
             <ul>
               <li><code>required_labels</code>: every required label appears somewhere in the diagram.</li>
               <li><code>entity_count</code>: the observed entity count matches the expected count exactly.</li>
@@ -469,7 +521,7 @@
     <div class="container">
       <h2 class="section-title" id="heading-task-index">Benchmark Summary</h2>
       <div class="prose">
-        <p>A compact view of the benchmark coverage before diving into the full detailed task listing.</p>
+        <p>Overview of task counts and difficulty buckets across the four categories.</p>
       </div>
       <table>
         <thead>
@@ -490,23 +542,23 @@
   <section id="documentation" aria-labelledby="heading-documentation">
     <div class="container">
       <h2 class="section-title" id="heading-documentation">Documentation</h2>
-      <p class="docs-intro">Core entrypoints and artifacts for working with the benchmark:</p>
+      <p class="docs-intro">Main guides and files for working with the benchmark:</p>
       <ul class="docs-list">
         <li>
           <a href="./pages/quickstart.html">Quick Start Guide</a>
-          <span> -  environment setup, rendering, smoke tests, batch runs, judging, and local website preview</span>
+          <span>Environment setup, rendering, smoke tests, batch runs, judging, and local website preview</span>
         </li>
         <li>
           <a href="./assets/data/site_data.json">Task Metadata</a>
-          <span> -  generated category and task index consumed by the published website</span>
+          <span>Generated category and task index used by the published website</span>
         </li>
         <li>
           <a href="./pages/tasks.html">Tasks</a>
-          <span> -  full detailed task inventory generated from the benchmark repository</span>
+          <span>Full task inventory generated from the benchmark repository</span>
         </li>
         <li>
           <a href="#technical">Technical Details</a>
-          <span> -  inference, rendering, scoring, and repository-structure notes</span>
+          <span>Inference, rendering, scoring, and repository layout notes</span>
         </li>
       </ul>
     </div>
@@ -516,8 +568,8 @@
     <div class="container" style="text-align: center;">
       <h2 class="section-title">Publishing Notes</h2>
       <div class="prose publish-note">
-        <p>The website is static and GitHub Pages-ready. Its data file is generated from the real task tree, so publishing the site also publishes the benchmark structure.</p>
-        <p>Contributions are expected to happen through the repository itself: new tasks, improved judges, better renderers, and stronger evaluation baselines can all build on the same layout.</p>
+        <p>The site is static and hosted on GitHub Pages, with its JSON data generated directly from the task tree.</p>
+        <p>New tasks, judge improvements, renderers, and evaluation baselines can be contributed directly through the repository.</p>
       </div>
     </div>
   </section>
@@ -542,7 +594,7 @@
     <div class="container">
       <h2 class="section-title" id="heading-citation">Citation</h2>
       <div class="prose">
-        <p>If you use ASCIITermDraw-Bench — the benchmark, tasks, tooling, leaderboard, or results — please credit this work and cite it as:</p>
+        <p>If you use ASCIITermDraw-Bench (the benchmark, tasks, tooling, leaderboard, or results), please credit this work and cite it as:</p>
       </div>
       <pre><code>@misc{singh2026asciitermdrawbench,
       title={ASCIITermDraw-Bench: Benchmarking ASCII Diagram Generation and Editing},
@@ -555,10 +607,10 @@
         <h3 class="subsection-title" id="heading-license">License</h3>
         <ul>
           <li><strong>Code / tooling</strong> (runners, renderers, judge, website source):
-            <a href="https://github.com/YuvrajSingh-mist/ASCIITermDraw-Benchmark/blob/master/LICENSE" target="_blank" rel="noopener">Apache License 2.0</a> — keep the copyright notice and
+            <a href="https://github.com/YuvrajSingh-mist/ASCIITermDraw-Benchmark/blob/master/LICENSE" target="_blank" rel="noopener">Apache License 2.0</a>. Keep the copyright notice and
             <a href="https://github.com/YuvrajSingh-mist/ASCIITermDraw-Benchmark/blob/master/NOTICE" target="_blank" rel="noopener">NOTICE</a> when you redistribute.</li>
           <li><strong>Benchmark task content</strong> (task definitions, reference diagrams, judge prompts, the public example dataset, and published evaluation artifacts):
-            <a href="https://github.com/YuvrajSingh-mist/ASCIITermDraw-Benchmark/blob/master/LICENSE-DATASET" target="_blank" rel="noopener">CC BY 4.0</a> — free to use and adapt, including commercially,
+            <a href="https://github.com/YuvrajSingh-mist/ASCIITermDraw-Benchmark/blob/master/LICENSE-DATASET" target="_blank" rel="noopener">CC BY 4.0</a>. Free to use and adapt, including commercially,
             <strong>with attribution</strong> to Yuvraj Singh (name + link; indicate changes if you modify).</li>
         </ul>
         <p>The private 80-task evaluation set is not distributed and is not covered by the CC BY grant. Public tasks are published on
