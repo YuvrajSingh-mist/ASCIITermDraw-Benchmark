@@ -1,16 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="ASCIITermDraw-Bench: ASCII diagram benchmark">
-  <rect width="200" height="200" rx="44" fill="#faf8f5"/>
-  <!-- terminal -->
-  <rect x="28" y="28" width="144" height="144" rx="16" fill="#2c2c2c"/>
-  <circle cx="48" cy="48" r="5" fill="#b45046"/>
-  <circle cx="62" cy="48" r="5" fill="#be963c"/>
-  <circle cx="76" cy="48" r="5" fill="#50965a"/>
-  <!-- ASCII boxes -->
-  <rect x="44" y="68" width="48" height="40" fill="none" stroke="#8a7355" stroke-width="7"/>
-  <rect x="108" y="88" width="48" height="52" fill="none" stroke="#6b8a94" stroke-width="7"/>
-  <!-- connector + node -->
-  <path d="M92 88 H100 V114 H108" fill="none" stroke="#e8e6e2" stroke-width="6" stroke-linejoin="round"/>
-  <circle cx="100" cy="88" r="6" fill="#8a7355"/>
-  <!-- block cursor -->
-  <rect x="44" y="148" width="10" height="14" fill="#8a7355"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="ASCIITermDraw-Bench">
+  <rect x="0" y="0" width="200" height="200" rx="44" fill="#faf8f5"/>
+  <text x="78" y="118" font-family="Didot, 'Bodoni 72', Baskerville, Georgia, serif" font-size="100" font-weight="400" fill="#8a7355" text-anchor="middle">A</text>
+  <text x="126" y="142" font-family="Didot, 'Bodoni 72', Baskerville, Georgia, serif" font-size="100" font-weight="400" fill="#8a7355" text-anchor="middle">T</text>
 </svg>
