@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="ASCIITermDraw-Bench">
   <rect x="0" y="0" width="200" height="200" rx="44" fill="#faf8f5"/>
-  <rect x="36" y="36" width="128" height="128" rx="10" fill="none" stroke="#2c2c2c" stroke-width="10"/>
-  <path d="M100 41 V163 M41 100 H163" fill="none" stroke="#8a7355" stroke-width="9" stroke-linecap="round"/>
-  <rect x="110" y="110" width="44" height="44" rx="6" fill="#6b8a94" stroke="#2c2c2c" stroke-width="6"/>
+  <text x="78" y="118" font-family="Didot, 'Bodoni 72', Baskerville, Georgia, serif" font-size="100" font-weight="400" fill="#8a7355" text-anchor="middle">A</text>
+  <text x="126" y="142" font-family="Didot, 'Bodoni 72', Baskerville, Georgia, serif" font-size="100" font-weight="400" fill="#8a7355" text-anchor="middle">T</text>
 </svg>
